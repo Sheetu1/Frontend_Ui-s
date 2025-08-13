@@ -1,8 +1,15 @@
+import AboutSectio from "./components/AboutSectio"
+import FooterSection from "./components/FooterSection"
+import HeroSection from "./components/HeroSection"
+import Navbar from "./components/Navbar"
 
 const App = () => {
   return (
     <div>
-      <h1>hello how are you </h1>
+      <Navbar/>
+      <HeroSection/>
+      <AboutSectio/>
+      <FooterSection/>
     </div>
   )
 }
